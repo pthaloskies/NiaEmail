@@ -1,0 +1,13 @@
+# Instruction files (not needed for deployment)
+SETUP-INSTRUCTIONS.txt
+GOOGLE-SCRIPT-CODE.txt
+GOOGLE-SCRIPT-SIMPLE.txt
+FIX-ERROR-400.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
